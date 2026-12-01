@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>World test 4</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div id="loading"><div class="box"><div id="loadBar"><div id="loadFill"></div></div><div id="loadText">Growing the world…</div></div></div>
+
+<div id="panel">
+  <pre id="info"></pre>
+  <div class="row"><span>Weather</span><div id="weather"></div></div>
+  <div class="row"><span>Season</span><div id="season"></div></div>
+  <div class="row"><span>Hour</span><div id="hour"></div></div>
+  <div class="row"><span>Speed</span><div id="speed"></div></div>
+  <div class="row"><span>Seed</span><div><input id="seedIn" type="text" inputmode="numeric"><button id="seedGo">Grow</button><button id="seedNew">New</button></div></div>
+  <div class="row" id="ctl"><span></span><div><button id="mapBtn">Map</button><button id="sound">Sound: on</button><button id="hide">Hide panel</button></div></div>
+  <div class="help">Drag or WASD to move · wheel to zoom · Q / E to turn · M for the map. Click anywhere once to start the sound.</div>
+</div>
+
+<div id="map"><canvas id="mapcv" width="360" height="360"></canvas></div>
+
+<script src="js/util.js"></script>
+<script src="js/config.js"></script>
+<script src="js/world.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/terrain.js"></script>
+<script src="js/env.js"></script>
+<script src="js/entities.js"></script>
+<script src="js/render.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
